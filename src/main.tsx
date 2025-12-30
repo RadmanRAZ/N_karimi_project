@@ -2,6 +2,7 @@ import { StrictMode, useEffect, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import './index.css';
 import App from './App.tsx';
+import { SpeedInsights } from "@vercel/speed-insights/next"
 
 const Index = () => {
   const [file, setFile] = useState<string>('');
@@ -22,6 +23,7 @@ const Index = () => {
   return (
     <StrictMode>
       <App file={file} />
+      <SpeedInsights />
     </StrictMode>
   );
 };
